@@ -1,4 +1,4 @@
-# ¡Hola! 👋 Soy [Tu Nombre]
+# ¡Hola! 👋 Soy Samuel Sáez
 
 ¡Bienvenido a mi perfil de GitHub! Soy un apasionado de la programación y el desarrollo de software. Me encanta aprender nuevas tecnologías y colaborar en proyectos interesantes. Aquí encontrarás una variedad de proyectos que van desde aplicaciones web, automatización, hasta exploraciones en el mundo de la inteligencia artificial.
 
