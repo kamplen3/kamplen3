@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy [Tu Nombre]
 
-<!--
-**kamplen3/kamplen3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Bienvenido a mi perfil de GitHub! Soy un apasionado de la programación y el desarrollo de software. Me encanta aprender nuevas tecnologías y colaborar en proyectos interesantes. Aquí encontrarás una variedad de proyectos que van desde aplicaciones web, automatización, hasta exploraciones en el mundo de la inteligencia artificial.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 Tecnologías y Herramientas
+
+- **Lenguajes**: Python, JavaScript, TypeScript, Java, C#
+- **Frameworks y Librerías**: React, Node.js, Django, Flask, Express
+- **Bases de Datos**: PostgreSQL, MySQL, MongoDB
+- **Herramientas de DevOps**: Docker, Kubernetes, Git, CI/CD
+- **Otros**: GitHub Actions, Web APIs, REST, GraphQL
+
+¡Gracias por visitar mi perfil! Si tienes alguna pregunta o quieres colaborar en algún proyecto, no dudes en contactarme. 🚀
+
